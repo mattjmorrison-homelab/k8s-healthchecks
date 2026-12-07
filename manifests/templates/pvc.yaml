@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: healthchecks
+  name: healthchecks-imac
   namespace: healthchecks
 spec:
   accessModes:

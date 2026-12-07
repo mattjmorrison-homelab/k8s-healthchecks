@@ -19,6 +19,8 @@ spec:
   backoffLimit: 2
   template:
     spec:
+      nodeSelector:
+        kubernetes.io/hostname: imac
       serviceAccountName: healthchecks
       restartPolicy: Never
       containers:
@@ -48,7 +50,7 @@ spec:
       volumes:
         - name: data
           persistentVolumeClaim:
-            claimName: healthchecks
+            claimName: healthchecks-imac
         - name: script
           configMap:
             name: healthchecks-create-superuser-script

@@ -30,5 +30,5 @@ setup() {
     select(.kind == "Job" and .metadata.name == "healthchecks-create-superuser") |
     .spec.template.spec.volumes[] | select(.name == "data") | .persistentVolumeClaim.claimName
   ' -)
-  [ "$claim" = "healthchecks" ]
+  [ "$claim" = "healthchecks-imac" ]
 }
